@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>狮鹫帝国 · 鹰牙城总督</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game-wrap">
+    <canvas id="game-canvas" width="960" height="540"></canvas>
+
+    <!-- 顶部状态栏 -->
+    <div id="hud" class="hidden">
+      <div id="hud-day">
+        <span id="day-label">帝国历210年春 第 1 日</span>
+        <span id="day-progress"></span>
+      </div>
+      <div class="hud-res">
+        <div class="res"><img src="assets/ui/icon_gold.png" alt=""><span id="res-gold">0</span></div>
+        <div class="res"><img src="assets/ui/icon_food.png" alt=""><span id="res-food">0</span></div>
+        <div class="res"><img src="assets/ui/icon_pop.png" alt=""><span id="res-pop">0</span></div>
+        <div class="res"><img src="assets/ui/icon_morale.png" alt=""><span id="res-morale">0</span></div>
+        <div class="res"><img src="assets/ui/icon_order.png" alt=""><span id="res-order">0</span></div>
+        <div class="res"><img src="assets/ui/icon_favor.png" alt=""><span id="res-favor">0</span></div>
+      </div>
+      <button id="btn-endday" class="pixel-btn">结束今日</button>
+      <button id="btn-help" class="pixel-btn small">?</button>
+    </div>
+
+    <!-- 提示条 -->
+    <div id="hint" class="hidden"></div>
+
+    <!-- 交互提示 -->
+    <div id="interact-hint" class="hidden">按 F 互动</div>
+
+    <!-- 模态层 -->
+    <div id="modal-root" class="hidden"></div>
+
+    <!-- 消息通知 -->
+    <div id="toast-root"></div>
+
+    <!-- 标题画面 -->
+    <div id="title-screen">
+      <div class="title-card">
+        <img src="assets/ui/emblem.png" alt="" id="title-emblem">
+        <h1>狮鹫帝国</h1>
+        <h2>鹰牙城总督</h2>
+        <p class="title-sub">帝国历210年 · 马库斯一世治世</p>
+        <button id="btn-start" class="pixel-btn big">开始游戏</button>
+        <p class="title-tip">WASD / 方向键移动 · F 互动</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/util.js"></script>
+  <script src="js/assets.js"></script>
+  <script src="js/events_data.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
